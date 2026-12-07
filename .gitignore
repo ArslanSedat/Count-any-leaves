@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+models/*.onnx
+models/*.onnx.data
+*.pth
+data/*
+!data/.gitkeep
+results/*
+!results/.gitkeep
+.venv*/
+models/*.pt
+models/*.npz
